@@ -1,5 +1,5 @@
 /**
- * index.js — Campus Marketplace Backend Entry Point
+ * index.js — Student Aid Backend Entry Point
  *
  * Sets up:
  *  1. Express app with security + logging middleware
@@ -85,7 +85,7 @@ app.get('/api/health', (req, res) => {
   res.json({
     success: true,
     status: 'ok',
-    message: '🏪 Campus Marketplace API is running',
+    message: '🏪 Student Aid API is running',
     timestamp: new Date().toISOString(),
   })
 })
